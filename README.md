@@ -8,13 +8,13 @@
 
 ## 🧑‍💻 About Me
 
-- 💡 Full Stack Developer with hands-on experience building and maintaining production applications using the MERN stack and Next.js.
-- ⚙️ Skilled in JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, REST APIs, JWT Authentication, RBAC, and Tailwind CSS.
-- 🛠️ Experienced in developing responsive frontend interfaces, backend services, database-driven applications, authentication workflows, and reusable UI components.
-- 🏢 Currently working on production applications including a Clinic Management System, HRMS, and company website at TechnoFuzn Products Pvt. Ltd.
-- 🔧 Experienced in debugging production issues, API integration, testing, performance improvements, and application maintenance.
-- 🤝 Familiar with Git, GitHub, Jira, Agile development, code reviews, testing, deployment, and team collaboration.
-- 🚀 Always learning, building, and improving real-world software products.
+- Full Stack Developer with hands-on experience building and maintaining production applications using the MERN stack and Next.js.
+- Skilled in JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, REST APIs, JWT Authentication, RBAC, and Tailwind CSS.
+- Experienced in developing responsive frontend interfaces, backend services, database-driven applications, authentication workflows, and reusable UI components.
+- Currently working on production applications including a Clinic Management System, HRMS, and company website at TechnoFuzn Products Pvt. Ltd.
+- Experienced in debugging production issues, API integration, testing, performance improvements, and application maintenance.
+- Familiar with Git, GitHub, Jira, Agile development, code reviews, testing, deployment, and team collaboration.
+- Always learning, building, and improving real-world software products.
 
 ---
 
